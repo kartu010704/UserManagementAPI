@@ -1,0 +1,8 @@
+C:\Users\NR291KE\OneDrive - EY\Downloads\UserManagementAPI\UserManagementAPI\obj\Debug\net10.0\UserManagementAPI.csproj.AssemblyReference.cache
+C:\Users\NR291KE\OneDrive - EY\Downloads\UserManagementAPI\UserManagementAPI\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\NR291KE\OneDrive - EY\Downloads\UserManagementAPI\UserManagementAPI\obj\Debug\net10.0\UserManagementAPI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\NR291KE\OneDrive - EY\Downloads\UserManagementAPI\UserManagementAPI\obj\Debug\net10.0\UserManagementAPI.AssemblyInfoInputs.cache
+C:\Users\NR291KE\OneDrive - EY\Downloads\UserManagementAPI\UserManagementAPI\obj\Debug\net10.0\UserManagementAPI.AssemblyInfo.cs
+C:\Users\NR291KE\OneDrive - EY\Downloads\UserManagementAPI\UserManagementAPI\obj\Debug\net10.0\UserManagementAPI.csproj.CoreCompileInputs.cache
+C:\Users\NR291KE\OneDrive - EY\Downloads\UserManagementAPI\UserManagementAPI\obj\Debug\net10.0\UserManagementAPI.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\NR291KE\OneDrive - EY\Downloads\UserManagementAPI\UserManagementAPI\obj\Debug\net10.0\UserManagementAPI.MvcApplicationPartsAssemblyInfo.cache
